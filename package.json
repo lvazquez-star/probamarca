@@ -1,0 +1,7 @@
+{
+  "name": "probamarca",
+  "version": "0.1.0",
+  "description": "Expediente de uso de marca: revisa documentos y orienta qué probar ante el IMPI",
+  "private": true,
+  "scripts": { "test": "node tests/engine.test.js" }
+}
