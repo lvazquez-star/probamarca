@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cfdi:Comprobante xmlns:cfdi="http://www.sat.gob.mx/cfd/4" xmlns:tfd="http://www.sat.gob.mx/TimbreFiscalDigital" Version="4.0" Serie="A" Folio="200" Fecha="2026-11-20T14:32:00" SubTotal="4310.34" Total="5000.00" Moneda="MXN" TipoDeComprobante="I">
+  <cfdi:Emisor Rfc="CAL210315AB7" Nombre="CAFÉ ALBORADA SA DE CV" RegimenFiscal="601"/>
+  <cfdi:Receptor Rfc="XAXX010101000" Nombre="PUBLICO EN GENERAL" UsoCFDI="G03"/>
+  <cfdi:Conceptos><cfdi:Concepto ClaveProdServ="90101501" Cantidad="1" Descripcion="Venta" ValorUnitario="4310.34" Importe="4310.34"/></cfdi:Conceptos>
+  <cfdi:Complemento><tfd:TimbreFiscalDigital Version="1.1" UUID="9e3779b1-4a1b-4c2d-9e3f-000000009e37" FechaTimbrado="2026-11-20T14:33:10"/></cfdi:Complemento>
+</cfdi:Comprobante>
