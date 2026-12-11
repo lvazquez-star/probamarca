@@ -100,3 +100,9 @@ Cuando dos personas emiten las facturas y documentos, el uso de quien no es titu
 - **Nulidad:** el dictamen calcula el primer uso sostenible y revisa la continuidad hasta la fecha de la contraparte.
 - **Causa justificada:** los periodos sin uso con causa justificada declarada se tratan como cubiertos, y se avisa que la causa debe acreditarse.
 - **Licencias:** el uso de un licenciatario con licencia inscrita cuenta como del titular. Si no está inscrita, la app avisa.
+
+## Demo en línea y pruebas
+
+- Demo publicada: https://lvazquez-star.github.io/probamarca/?demo=1 (carga el caso ficticio CAFÉ ALBORADA).
+- Pruebas del motor de reglas: `npm test` o `node tests/engine.test.js`.
+- El orden real del desarrollo de hoy está en `BITACORA.md`.
